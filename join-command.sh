@@ -1,0 +1,1 @@
+kubeadm join 192.168.99.10:6443 --token fpu83e.pd62fbssz93qbg3y --discovery-token-ca-cert-hash sha256:6f68fd61a2e3dee5ce0bc28b93914a9bd03e1871bc40b953ebd1ca6880d4a5bb 
